@@ -102,7 +102,7 @@ au BufRead,BufNewFile *.pp            set filetype=puppet
 " set fillchars=vert:\|
 set fillchars=vert:│
 
-set colorcolumn=101
+" set colorcolumn=101
 set cursorline
 
 "My changes
@@ -218,7 +218,7 @@ set ignorecase
 set smartcase
 
 " Textwidth for folding
-set textwidth=100
+" set textwidth=100
 
 " }}}
 " PLUGINS + CUSTOM FUNCTIONS {{{
