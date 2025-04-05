@@ -80,8 +80,8 @@ highlight Normal ctermbg=233
 colorscheme nnkd
 
 " whitespace
-highlight ExtraWhitespace ctermbg=red guibg=red
-autocmd Syntax * syn match ExtraWhitespace /\s\+$/ containedin=ALL
+" highlight ExtraWhitespace ctermbg=red guibg=red
+" autocmd Syntax * syn match ExtraWhitespace /\s\+$/ containedin=ALL
 
 " Undefined Marks
 highlight UndefinedMarks ctermfg=yellow
