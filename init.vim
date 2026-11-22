@@ -14,6 +14,7 @@ Plug 'airblade/vim-gitgutter'
 Plug 'w0rp/ale'
 Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
+Plug 'folke/tokyonight.nvim'
 
 
 "Old
@@ -75,9 +76,17 @@ call plug#end()
 " }}}
 " LOOK AND SYNTAX HILIGHTING {{{
 set t_Co=256
+set termguicolors
 syntax on
-highlight Normal ctermbg=233
-colorscheme nnkd
+let g:airline_theme = 'base16'
+try
+  colorscheme tokyonight-night
+catch
+  " fall back to the old scheme until :PlugInstall has fetched tokyonight
+  set notermguicolors
+  highlight Normal ctermbg=233
+  colorscheme nnkd
+endtry
 
 " whitespace
 " highlight ExtraWhitespace ctermbg=red guibg=red
